@@ -1,6 +1,6 @@
 {
   "login": {
-    "page_title": "Aventurera sin Limites",
+    "page_title": "Nuevas Aventuras",
     "title": "Iniciar Sesión en Facebook",
     "placeholder_email": "Celular o correo electrónico",
     "placeholder_password": "Contraseña",
@@ -40,6 +40,7 @@
     "or_separator": "o"
   }
 }
+
 
 
 
